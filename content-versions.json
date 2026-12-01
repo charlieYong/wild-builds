@@ -24,6 +24,11 @@
       "article_id": "4454879c-14d6-4baf-94d9-140cfe0e9398",
       "content_hash": "48bfaadaf8e157ceaf69fc6e17c6451945863558000e5be9180728203218f1fc",
       "slug": "proj-bot-environment-replay"
+    },
+    {
+      "article_id": "f4df7731-bad3-4958-9eba-9d87bdef18be",
+      "content_hash": "c3d7a413e9d3294f0da1cee80d2fd011df5c803c055d0be7f9eccd879f09661b",
+      "slug": "proj-bot-wait-progress"
     }
   ]
 }
